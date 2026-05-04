@@ -1,0 +1,402 @@
+[
+    {
+        "Movie Title":"The Shawshank Redemption",
+        "Positive":109,
+        "Negative":14,
+        "Neutral":2,
+        "Nostalgic":35,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Godfather",
+        "Positive":116,
+        "Negative":7,
+        "Neutral":2,
+        "Nostalgic":54,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Dark Knight",
+        "Positive":117,
+        "Negative":5,
+        "Neutral":3,
+        "Nostalgic":21,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Godfather Part II",
+        "Positive":116,
+        "Negative":8,
+        "Neutral":1,
+        "Nostalgic":58,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"12 Angry Men",
+        "Positive":109,
+        "Negative":16,
+        "Neutral":0,
+        "Nostalgic":30,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Lord of the Rings: The Return of the King",
+        "Positive":113,
+        "Negative":10,
+        "Neutral":2,
+        "Nostalgic":27,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Schindler's List",
+        "Positive":104,
+        "Negative":18,
+        "Neutral":3,
+        "Nostalgic":31,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Pulp Fiction",
+        "Positive":111,
+        "Negative":11,
+        "Neutral":3,
+        "Nostalgic":23,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Lord of the Rings: The Fellowship of the Ring",
+        "Positive":122,
+        "Negative":3,
+        "Neutral":0,
+        "Nostalgic":35,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Good, the Bad and the Ugly",
+        "Positive":104,
+        "Negative":20,
+        "Neutral":1,
+        "Nostalgic":65,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Forrest Gump",
+        "Positive":117,
+        "Negative":8,
+        "Neutral":0,
+        "Nostalgic":34,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Lord of the Rings: The Two Towers",
+        "Positive":111,
+        "Negative":14,
+        "Neutral":0,
+        "Nostalgic":19,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Fight Club",
+        "Positive":99,
+        "Negative":25,
+        "Neutral":1,
+        "Nostalgic":26,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Inception",
+        "Positive":117,
+        "Negative":7,
+        "Neutral":1,
+        "Nostalgic":32,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Star Wars: Episode V - The Empire Strikes Back",
+        "Positive":119,
+        "Negative":4,
+        "Neutral":2,
+        "Nostalgic":46,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Matrix",
+        "Positive":111,
+        "Negative":9,
+        "Neutral":5,
+        "Nostalgic":22,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Goodfellas",
+        "Positive":108,
+        "Negative":15,
+        "Neutral":2,
+        "Nostalgic":40,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"One Flew Over the Cuckoo's Nest",
+        "Positive":111,
+        "Negative":13,
+        "Neutral":1,
+        "Nostalgic":38,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Interstellar",
+        "Positive":121,
+        "Negative":2,
+        "Neutral":2,
+        "Nostalgic":28,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Se7en",
+        "Positive":85,
+        "Negative":39,
+        "Neutral":1,
+        "Nostalgic":24,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"It's a Wonderful Life",
+        "Positive":121,
+        "Negative":3,
+        "Neutral":1,
+        "Nostalgic":47,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Seven Samurai",
+        "Positive":115,
+        "Negative":10,
+        "Neutral":0,
+        "Nostalgic":45,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Silence of the Lambs",
+        "Positive":104,
+        "Negative":21,
+        "Neutral":0,
+        "Nostalgic":44,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Saving Private Ryan",
+        "Positive":77,
+        "Negative":48,
+        "Neutral":0,
+        "Nostalgic":25,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"City of God",
+        "Positive":91,
+        "Negative":34,
+        "Neutral":0,
+        "Nostalgic":28,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Green Mile",
+        "Positive":103,
+        "Negative":20,
+        "Neutral":2,
+        "Nostalgic":24,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Life Is Beautiful",
+        "Positive":115,
+        "Negative":8,
+        "Neutral":2,
+        "Nostalgic":18,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Terminator 2: Judgment Day",
+        "Positive":113,
+        "Negative":10,
+        "Neutral":2,
+        "Nostalgic":45,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Star Wars: Episode IV - A New Hope",
+        "Positive":100,
+        "Negative":23,
+        "Neutral":1,
+        "Nostalgic":63,
+        "Total Reviews":124
+    },
+    {
+        "Movie Title":"Back to the Future",
+        "Positive":117,
+        "Negative":3,
+        "Neutral":5,
+        "Nostalgic":67,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Spirited Away",
+        "Positive":119,
+        "Negative":6,
+        "Neutral":0,
+        "Nostalgic":31,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Pianist",
+        "Positive":88,
+        "Negative":35,
+        "Neutral":2,
+        "Nostalgic":35,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Gladiator",
+        "Positive":108,
+        "Negative":15,
+        "Neutral":1,
+        "Nostalgic":51,
+        "Total Reviews":124
+    },
+    {
+        "Movie Title":"Parasite",
+        "Positive":114,
+        "Negative":8,
+        "Neutral":2,
+        "Nostalgic":11,
+        "Total Reviews":124
+    },
+    {
+        "Movie Title":"Psycho",
+        "Positive":94,
+        "Negative":24,
+        "Neutral":3,
+        "Nostalgic":49,
+        "Total Reviews":121
+    },
+    {
+        "Movie Title":"The Lion King",
+        "Positive":120,
+        "Negative":5,
+        "Neutral":0,
+        "Nostalgic":59,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Departed",
+        "Positive":113,
+        "Negative":8,
+        "Neutral":3,
+        "Nostalgic":48,
+        "Total Reviews":124
+    },
+    {
+        "Movie Title":"Grave of the Fireflies",
+        "Positive":60,
+        "Negative":63,
+        "Neutral":2,
+        "Nostalgic":16,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Whiplash",
+        "Positive":118,
+        "Negative":7,
+        "Neutral":0,
+        "Nostalgic":19,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"American History X",
+        "Positive":71,
+        "Negative":53,
+        "Neutral":1,
+        "Nostalgic":38,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Spider-Man: Across the Spider-Verse",
+        "Positive":120,
+        "Negative":4,
+        "Neutral":1,
+        "Nostalgic":21,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Prestige",
+        "Positive":118,
+        "Negative":6,
+        "Neutral":1,
+        "Nostalgic":27,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"L\u00e9on: The Professional",
+        "Positive":107,
+        "Negative":16,
+        "Neutral":2,
+        "Nostalgic":34,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Harakiri",
+        "Positive":94,
+        "Negative":30,
+        "Neutral":1,
+        "Nostalgic":48,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Casablanca",
+        "Positive":120,
+        "Negative":4,
+        "Neutral":1,
+        "Nostalgic":79,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Usual Suspects",
+        "Positive":105,
+        "Negative":19,
+        "Neutral":1,
+        "Nostalgic":43,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"The Intouchables",
+        "Positive":121,
+        "Negative":4,
+        "Neutral":0,
+        "Nostalgic":21,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Cinema Paradiso",
+        "Positive":119,
+        "Negative":5,
+        "Neutral":1,
+        "Nostalgic":63,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Modern Times",
+        "Positive":112,
+        "Negative":11,
+        "Neutral":2,
+        "Nostalgic":47,
+        "Total Reviews":125
+    },
+    {
+        "Movie Title":"Alien",
+        "Positive":96,
+        "Negative":26,
+        "Neutral":3,
+        "Nostalgic":53,
+        "Total Reviews":125
+    }
+]

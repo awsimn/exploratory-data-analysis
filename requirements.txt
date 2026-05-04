@@ -1,0 +1,29 @@
+Libraries and addons used:
+
+pandas library
+
+time module
+
+playwright via playwright.sync_api
+
+json library
+
+SentimentIntensityAnalyzer from vaderSentiment
+
+re module
+
+nltk library
+
+stopwords from nltk.corpus
+
+word_tokenize from nltk.tokenize
+
+WordNetLemmatizer from nltk.stem 
+
+Counter from collections module
+
+matplotlib.pyplot library 
+
+seaborn library
+
+wordcloud library
